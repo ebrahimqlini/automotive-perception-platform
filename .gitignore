@@ -1,0 +1,83 @@
+# Python bytecode and local caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.*.example
+
+# IDE and operating-system state
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.code-workspace
+*.suo
+*.user
+*.iml
+.DS_Store
+Thumbs.db
+
+# Jupyter runtime state
+.ipynb_checkpoints/
+
+# Datasets, model weights, checkpoints, and generated experiments
+/data/
+/datasets/
+/nuscenes/
+/artifacts/
+/outputs/
+/runs/
+/checkpoints/
+wandb/
+logs/
+*.log
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.engine
+*.plan
+*.pb
+*.tflite
+*.weights
+*.pkl
+*.joblib
+*.pt2
+*.mlmodel
+*.mlpackage/
+*.h5
+*.hdf5
+*.keras
+
+# Common dataset archive formats, including archives outside data directories
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
+*.tar.xz
+*.txz
+*.tar.zst
+*.7z
+*.rar
+
+# Local secrets and credentials
+secrets/
+*.pem
+*.key
+credentials.json

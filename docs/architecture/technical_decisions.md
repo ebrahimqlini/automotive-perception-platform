@@ -1,6 +1,6 @@
 # Technical Decisions and Feasibility Register
 
-**Status:** Proposed for pre-M0 review. The full field-level contract is maintained only in [`module_contracts.md`](module_contracts.md); decisions below summarize gates and point to their ADRs. No item authorizes implementation or data acquisition.
+**Status:** Proposed design decisions. M0 is complete as a read-only repository audit; M1 has not started. Implementation, model training, detector inference, and performance evaluation have not started. The full field-level contract is maintained only in [`module_contracts.md`](module_contracts.md); decisions below summarize gates and point to their ADRs. No item authorizes implementation or data acquisition.
 
 ## Decision index
 
